@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org">
+
+    <head th:replace="~{general/fragmentos :: head}"></head>
+
+    <body>
+
+        <header th:replace="~{general/fragmentos :: header}"></header>
+
+        <main class="container mt-4">
+
+            <section class="p-5 mb-4 bg-light rounded-3 shadow-sm">
+                <div class="container-fluid py-4">
+                    <h1 class="display-5 fw-bold text-success">
+                        <i class="fa-solid fa-dumbbell"></i>
+                        Gimnasio Fitness
+                    </h1>
+
+                    <p class="col-md-8 fs-5">
+                        Bienvenido a Gimnasio Fitness, un espacio diseñado para mejorar tu salud,
+                        fuerza, condición física y bienestar mediante clases guiadas por entrenadores.
+                    </p>
+
+                    <a th:href="@{/servicio/listado}" class="btn btn-success btn-lg fa-calendar-check"></i>
+                        Ver clases disponibles
+                    </a>
+                </div>
+            </section>
+
+            <section class="row align-items-center mb-4">
+                <div class="col-md-6">
+                    <h2 class="text-primary">
+                        Nueva clase destacada: HIIT Intensivo
+                    </h2>
+
+                    <p>
+                        Entrenamiento de alta intensidad ideal para mejorar la resistencia,
+                        quemar calorías y fortalecer el cuerpo completo en sesiones dinámicas.
+                    </p>
+
+                    <ul class="list-group mb-3">
+                        <li class="list-group-item">
+                            <strong>Duración:</strong> 45 minutos
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Nivel:</strong> Intermedio
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Beneficios:</strong> Cardio, fuerza y resistencia
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="ratio ratio-16x9 shadow-sm">
+                        <iframe src="https://www.youtube.com/embed/ml6cT4AZdqI"
+                                title="Rutina de entrenamiento HIIT"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row text-center mt-4">
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <i class="fa-solid fa-heart-pulse fa-2x text-danger mb-3"></i>
+                            <h5 class="card-title">Salud y bienestar</h5>
+                            <p class="card-text">
+                                Clases diseñadas para mejorar tu condición física y calidad de vida.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <i class="fa-solid fa-dumbbell fa-2x text-success mb-3"></i>
+                            <h5 class="card-title">Entrenamiento guiado</h5>
+                            <p class="card-text">
+                                Sesiones dirigidas para distintos objetivos y niveles de experiencia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <i class="fa-solid fa-users fa-2x text-primary mb-3"></i>
+                            <h5 class="card-title">Ambiente motivador</h5>
+                            <p class="card-text">
+                                Espacios pensados para entrenar con energía, disciplina y constancia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer th:replace="~{general/fragmentos :: footer}"></footer>
+
+    </body>
+</html>
